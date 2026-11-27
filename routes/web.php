@@ -21,3 +21,9 @@ Route::prefix('laporan-toko')->group(function () {
     Route::get('/pdf', [LaporanTokoController::class, 'exportPdf']);
     Route::get('/excel', [LaporanTokoController::class, 'exportExcel']);
 });
+
+
+//18 kontak
+Route::get('/kontak', function () {
+    return view('kontak');
+});
